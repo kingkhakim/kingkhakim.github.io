@@ -656,6 +656,12 @@ h2 span {
   line-height: 1.8;
 }
 
+.education-resource-links {
+  display: grid;
+  justify-items: start;
+  gap: 0.65rem;
+}
+
 .education-highlights,
 .project-highlights {
   display: grid;
@@ -989,6 +995,15 @@ h2 span {
   font-size: 0.62rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
+}
+
+.project-dashboard-heading a {
+  color: var(--accent-strong);
+  white-space: nowrap;
+}
+
+.project-dashboard-heading a:hover {
+  color: var(--text);
 }
 
 .dashboard-embed-frame {
