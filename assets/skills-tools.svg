@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title description">
+  <title id="title">Software tools</title>
+  <desc id="description">Canva, Google Data Studio, Odoo, Excel, and ChatGPT.</desc>
+  <g fill="#211721" stroke="#49364a" stroke-width="2">
+    <rect x="40" y="35" width="250" height="230" rx="24"/>
+    <rect x="325" y="35" width="250" height="230" rx="24"/>
+    <rect x="610" y="35" width="250" height="230" rx="24"/>
+    <rect x="182" y="315" width="250" height="230" rx="24"/>
+    <rect x="467" y="315" width="250" height="230" rx="24"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle" fill="#f3eee9">
+    <circle cx="165" cy="118" r="44" fill="#00c4cc"/>
+    <text x="165" y="138" font-family="Georgia, serif" font-size="61" font-style="italic" font-weight="700" fill="#ffffff">C</text>
+    <text x="165" y="225" font-size="26" font-weight="700">Canva</text>
+
+    <rect x="410" y="90" width="22" height="52" rx="5" fill="#4285f4"/>
+    <rect x="444" y="70" width="22" height="72" rx="5" fill="#fbbc04"/>
+    <rect x="478" y="48" width="22" height="94" rx="5" fill="#ea4335"/>
+    <path d="M398 151h114" fill="none" stroke="#8ab4f8" stroke-linecap="round" stroke-width="6"/>
+    <text x="450" y="204" font-size="22" font-weight="700">Data Studio</text>
+
+    <path d="M690 105c17-30 47-30 64 0s-1 48-31 48-48-18-33-48Z" fill="#875a7b"/>
+    <circle cx="696" cy="111" r="11" fill="#f6a04d"/>
+    <circle cx="747" cy="111" r="11" fill="#71c7a5"/>
+    <text x="735" y="225" font-size="26" font-weight="700">Odoo</text>
+
+    <rect x="269" y="365" width="76" height="76" rx="13" fill="#21a366"/>
+    <path d="m291 384 18 20 18-20 8 8-18 20 18 20-8 8-18-20-18 20-8-8 18-20-18-20Z" fill="#fff"/>
+    <text x="307" y="505" font-size="26" font-weight="700">Excel</text>
+
+    <circle cx="592" cy="403" r="42" fill="#302436" stroke="#8e6db0" stroke-width="2"/>
+    <path d="M592 373v60M562 403h60M571 382l42 42M613 382l-42 42" stroke="#d8c6e7" stroke-linecap="round" stroke-width="5"/>
+    <circle cx="592" cy="403" r="8" fill="#f1876d"/>
+    <text x="592" y="505" font-size="26" font-weight="700">ChatGPT</text>
+  </g>
+</svg>
