@@ -3,149 +3,392 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#120d14">
+    <meta name="theme-color" content="#0d0d12">
     <meta
       name="description"
-      content="Mukhammad Iskhaq Khakim — Psychology graduate with practical exposure to recruitment workflows, psychological assessment, HR administration, employee lifecycle processes, and organizational development."
+      content="Mukhammad Iskhaq Khakim — Psychology graduate with quantitative research experience in psychometrics and Latent Class Analysis, alongside practical exposure to HR operations, recruitment workflows, and people analytics."
     >
-    <title>Mukhammad Iskhaq Khakim — Psychology &amp; Human Resources</title>
+    <title>Mukhammad Iskhaq Khakim — Psychology, HR &amp; Quantitative Research</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
     <link rel="preload" href="assets/portrait.jpg" as="image">
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#konten">Skip to content</a>
-    <header class="site-header">
+    <a class="skip-link" href="#content">Skip to main content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
       <nav class="navigation page-width" aria-label="Main navigation">
-        <a class="wordmark" href="#beranda" aria-label="Mukhammad Iskhaq Khakim, home">
+        <a class="wordmark" href="#home" aria-label="Mukhammad Iskhaq Khakim, home">
           <span class="wordmark-mark">MK</span>
           <span class="wordmark-name">Mukhammad Iskhaq Khakim</span>
         </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-          <span class="sr-only">Open navigation</span>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Toggle navigation menu"
+        >
           <span></span>
           <span></span>
         </button>
+
         <div class="nav-links" id="nav-links">
-          <a href="#tentang">Summary</a>
-          <a href="#pendidikan">Education</a>
-          <a href="#pengalaman">Relevant Experience</a>
-          <a href="#organisasi">Organizational Experiences</a>
-          <a href="#proyek">HR &amp; Relevant Projects</a>
-          <a href="#keahlian">Skills</a>
-          <a href="#sertifikasi">Certifications</a>
-          <a href="#kontak">Contact</a>
-          <button class="theme-toggle" type="button" aria-label="Switch to light theme">
+          <a href="#summary">Summary</a>
+          <a href="#education">Education</a>
+          <a href="#experience">Experience</a>
+          <a href="#research">Research</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#contact">Contact</a>
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch to light theme"
+            title="Toggle color theme"
+          >
             <span class="theme-icon" aria-hidden="true">☼</span>
           </button>
         </div>
       </nav>
     </header>
 
-    <main id="konten">
-      <section class="hero page-width" id="beranda">
+    <main id="content">
+      <!-- 01 HERO -->
+      <section class="hero page-width" id="home" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> Seeking an HR Internship opportunity</p>
-          <p class="hero-greeting">Hello, I'm</p>
-          <h1>Mukhammad<br><span>Iskhaq Khakim.</span></h1>
-          <p class="hero-role">Psychology graduate</p>
-          <p class="hero-description">
-            Psychology graduate with a 3.6/4.00 GPA with practical exposure to
-            recruitment workflows, psychological assessment, HR administration,
-            employee lifecycle processes, and organizational development.
+          <p class="eyebrow hero-anim" style="--delay: 0ms">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to HR &amp; People Analytics Opportunities
           </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#pengalaman">Relevant Experience <span aria-hidden="true">↘</span></a>
-            <a class="text-link" href="#kontak">Contact <span aria-hidden="true">→</span></a>
+          <p class="hero-greeting hero-anim" style="--delay: 70ms">Hello, I&apos;m</p>
+          <h1 id="hero-title" class="hero-anim" style="--delay: 140ms">
+            Mukhammad<br><span>Iskhaq Khakim.</span>
+          </h1>
+          <p class="hero-role hero-anim" style="--delay: 210ms">
+            Psychology Graduate <span aria-hidden="true">·</span> Human Resources <span aria-hidden="true">·</span> Quantitative Research &amp; People Analytics
+          </p>
+          <p class="hero-description hero-anim" style="--delay: 280ms">
+            I combine psychological measurement, statistical modeling, and structured HR workflows
+            to understand human behavior and support evidence-based people decisions.
+          </p>
+          <div class="hero-actions hero-anim" style="--delay: 350ms">
+            <a class="button button-primary" href="#research">
+              Explore Research <span aria-hidden="true">↘</span>
+            </a>
+            <a class="button button-secondary" href="#experience">
+              Experience
+            </a>
+            <a class="text-link" href="#contact">
+              Contact <span aria-hidden="true">→</span>
+            </a>
           </div>
         </div>
 
-        <div class="hero-portrait" aria-label="Mukhammad Iskhaq Khakim's profile photo">
+        <div class="hero-portrait hero-anim-media" style="--delay: 220ms" aria-label="Portrait of Mukhammad Iskhaq Khakim">
           <div class="portrait-frame">
-            <img src="assets/portrait.jpg" alt="Mukhammad Iskhaq Khakim">
+            <img src="assets/portrait.jpg" alt="Portrait of Mukhammad Iskhaq Khakim">
           </div>
           <div class="portrait-caption">
             <span>Psychology</span>
             <span class="caption-divider" aria-hidden="true"></span>
-            <span>Human Resources</span>
+            <span>HR</span>
+            <span class="caption-divider" aria-hidden="true"></span>
+            <span>Quant Research</span>
           </div>
           <span class="portrait-index" aria-hidden="true">01 / PROFILE</span>
         </div>
-        <a class="scroll-cue" href="#tentang"><span></span> Scroll to explore</a>
+
+        <a class="scroll-cue hero-anim" style="--delay: 480ms" href="#summary">
+          <span class="scroll-cue-line" aria-hidden="true"></span>
+          Scroll to explore
+        </a>
       </section>
 
-      <section class="section page-width about-section" id="tentang">
-        <div class="section-heading">
-          <p class="eyebrow"><span>01</span><span class="eyebrow-line"></span> Professional Summary</p>
-          <h2>Psychology graduate<br><span>with a 3.6/4.00 GPA.</span></h2>
-          <div class="metric-row" aria-label="Resume highlights">
-            <div><strong>3.6</strong><span>Current GPA / 4.00</span></div>
-            <div><strong>10</strong><span>Clients per day</span></div>
-            <div><strong>65</strong><span>Residents</span></div>
-          </div>
-        </div>
-        <div class="about-copy">
-          <p class="lead">
-            Psychology graduate with a <strong>3.6/4.00</strong> GPA with practical exposure to
-            <strong>recruitment workflows, psychological assessment, HR administration,
-            employee lifecycle processes, and organizational development</strong>. Experienced in
-            behavioral assessment and client interaction through a rehabilitation counseling
-            internship, alongside exposure to <strong>Odoo HRIS/ERP workflows</strong> covering
-            recruitment, onboarding, attendance, overtime, and payroll. Developed a
-            competency-based recruitment case study using structured interviews, job simulations,
-            and <strong>Quality of Hire</strong> analysis. Seeking an <strong>HR Internship</strong>
-            opportunity to contribute analytical thinking, people-oriented communication, and
-            process-oriented execution across HR operations and talent management.
-          </p>
-          <div class="photo-slot has-photo" data-photo="about-profile">
-            <img src="assets/link-previews/workplace-photo.webp" alt="Mukhammad working at a computer in an office" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </section>
-
-      <section class="section focus-section" id="pendidikan">
-        <div class="page-width">
-          <div class="section-heading section-heading-wide">
-            <div>
-              <p class="eyebrow"><span>02</span><span class="eyebrow-line"></span> Education</p>
-              <h2>Education</h2>
+      <!-- 02 PROFESSIONAL SUMMARY -->
+      <section class="section page-width about-section" id="summary" aria-labelledby="summary-heading">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span>01</span><span class="eyebrow-line" aria-hidden="true"></span> Professional Summary</p>
+          <h2 id="summary-heading">
+            Human behavior,<br><span>grounded in evidence.</span>
+          </h2>
+          <div class="metric-row" aria-label="Key factual highlights">
+            <div class="metric-item reveal" style="--delay: 60ms">
+              <strong>3.6</strong>
+              <span>GPA / 4.00</span>
+            </div>
+            <div class="metric-item reveal" style="--delay: 120ms">
+              <strong>13,050</strong>
+              <span>Study sample</span>
+            </div>
+            <div class="metric-item reveal" style="--delay: 180ms">
+              <strong>10</strong>
+              <span>Clients / day</span>
+            </div>
+            <div class="metric-item reveal" style="--delay: 240ms">
+              <strong>65</strong>
+              <span>Residents led</span>
             </div>
           </div>
-          <article class="education-card">
+        </div>
+
+        <div class="about-copy">
+          <p class="lead reveal">
+            Psychology graduate from Universitas Negeri Surabaya with a <strong>3.6/4.00 GPA</strong>,
+            working at the intersection of <strong>human resources, behavioral assessment, and quantitative research</strong>.
+          </p>
+          <p class="body-text reveal" style="--delay: 80ms">
+            My background spans hands-on rehabilitation counseling exposure at BNN Surabaya,
+            ERP-HRIS workflow training in Odoo, and community leadership coordinating 65 residents.
+            On the analytical side, I published peer-reviewed quantitative research using Latent Class
+            Analysis on 13,050 gamers and built interactive Looker Studio dashboards for workforce
+            reporting.
+          </p>
+          <p class="body-text reveal" style="--delay: 140ms">
+            I am seeking an <strong>HR Internship</strong> or entry-level people-analytics role where I
+            can contribute disciplined data thinking, empathetic communication, and structured execution
+            across HR operations and talent management.
+          </p>
+          <div class="media-frame about-photo reveal-media" style="--delay: 180ms">
+            <img
+              src="assets/link-previews/workplace-photo.webp"
+              alt="Mukhammad Iskhaq Khakim working at a computer in an office environment"
+              loading="lazy"
+              decoding="async"
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 EDUCATION -->
+      <section class="section surface-band" id="education" aria-labelledby="education-heading">
+        <div class="page-width">
+          <div class="section-heading section-heading-wide reveal">
+            <div>
+              <p class="eyebrow"><span>02</span><span class="eyebrow-line" aria-hidden="true"></span> Education</p>
+              <h2 id="education-heading">Academic Foundation</h2>
+            </div>
+          </div>
+
+          <article class="education-card reveal">
             <div class="education-copy">
-              <p class="education-label">Feb 2022–Aug 2026</p>
+              <p class="meta-label">Feb 2022 – Aug 2026</p>
               <h3>Bachelor of Psychology</h3>
               <p class="education-school">Universitas Negeri Surabaya</p>
-              <p class="education-description">
-                Current GPA: <strong>GPA: 3.6/4.00</strong>
-              </p>
-              <ul class="education-highlights">
-                <li>Graduated with a <strong>Bachelor of Psychology (GPA: 3.6/4.00)</strong> from Universitas Negeri Surabaya, with academic interests in human behavior, organizational effectiveness, and data-driven human capital practices.</li>
-                <li>Studied <strong>Organizational Behavior and Human Capital Development</strong>, developing an academic understanding of workplace behavior, employee development, organizational dynamics, and people-related decision-making.</li>
-                <li>Completed coursework in <strong>Training Design and Assessment Techniques</strong>, building foundational knowledge of learning needs, assessment methods, and structured approaches to individual development.</li>
-                <li>Studied <strong>Psychological Assessment</strong>, developing knowledge of psychological measurement, behavioral observation, assessment procedures, and the interpretation of individual characteristics.</li>
+              <p class="education-gpa-line">Cumulative GPA: <strong>3.6 / 4.00</strong></p>
+              <ul class="clean-list">
+                <li>Completed undergraduate studies in psychology with a focus on human behavior, organizational effectiveness, and quantitative research methods.</li>
+                <li>Studied <strong>Organizational Behavior</strong> and <strong>Human Capital Development</strong>, building conceptual grounding in workplace dynamics, employee growth, and people-related decision-making.</li>
+                <li>Completed coursework in <strong>Training Design</strong> and <strong>Assessment Techniques</strong>, developing structured approaches to learning needs and individual evaluation.</li>
+                <li>Applied <strong>Psychological Assessment</strong> and <strong>Data Analysis</strong> principles across coursework and published quantitative thesis research.</li>
               </ul>
-              <p class="education-description">
-                <strong>Relevant coursework</strong>: Organizational Behavior, Training Design, Assessment Techniques, Human Capital Development, Psychological Assessment, Data Analysis.
+              <p class="coursework-line">
+                <strong>Relevant coursework:</strong> Organizational Behavior · Training Design · Assessment Techniques · Human Capital Development · Psychological Assessment · Data Analysis
               </p>
-              <div class="education-resource-links">
-                <a class="text-link" href="assets/link-previews/transcript-preview.webp" target="_blank" rel="noreferrer">
-                  Transcript <span aria-hidden="true">↗</span>
+              <div class="resource-links">
+                <a class="text-link" href="assets/link-previews/transcript-preview.webp" target="_blank" rel="noopener noreferrer">
+                  View Transcript <span aria-hidden="true">↗</span>
                 </a>
                 <a class="text-link" href="https://drive.google.com/drive/folders/1KVcOhiYOz3IqUnUEfbETmCnVPciZNXY2?usp=sharing" target="_blank" rel="noopener noreferrer">
-                  Download <span aria-hidden="true">↗</span>
+                  Download Documents <span aria-hidden="true">↗</span>
                 </a>
               </div>
             </div>
+
             <div class="education-aside">
-              <div class="gpa">
+              <div class="gpa-display">
                 <span class="gpa-value">3.6</span>
                 <span class="gpa-scale">/ 4.00</span>
-                <span class="gpa-label">Current GPA</span>
+                <span class="gpa-label">Cumulative GPA</span>
               </div>
-              <div class="photo-slot photo-slot-wide has-preview" data-photo="unesa-campus">
-                <a class="photo-preview" href="assets/link-previews/transcript-preview.webp" target="_blank" rel="noreferrer">
-                  <img src="assets/link-previews/transcript-preview.webp" alt="Academic transcript preview with personal identifiers blurred" loading="lazy" decoding="async">
+              <a
+                class="media-frame preview-link transcript-frame"
+                href="assets/link-previews/transcript-preview.webp"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open academic transcript preview"
+              >
+                <img
+                  src="assets/link-previews/transcript-preview.webp"
+                  alt="Academic transcript preview with personal identifiers blurred"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 04 RELEVANT EXPERIENCE -->
+      <section class="section page-width" id="experience" aria-labelledby="experience-heading">
+        <div class="section-heading section-heading-wide reveal">
+          <div>
+            <p class="eyebrow"><span>03</span><span class="eyebrow-line" aria-hidden="true"></span> Relevant Experience</p>
+            <h2 id="experience-heading">Practical &amp; Training Exposure</h2>
+          </div>
+          <p class="section-aside">
+            Distinguishing supervised internship responsibilities from structured HRIS/ERP program learning.
+          </p>
+        </div>
+
+        <div class="experience-stack">
+          <article class="experience-card reveal">
+            <div class="card-topline">
+              <span class="badge badge-subtle">Internship Experience</span>
+              <span>Feb 2025 – May 2025</span>
+            </div>
+            <div class="experience-body experience-split">
+              <div class="experience-content">
+                <h3>Rehabilitation Counselor Intern</h3>
+                <p class="card-org">BNN Surabaya (National Narcotics Agency)</p>
+                <ul class="clean-list">
+                  <li>Conducted behavioral observations and supported psychological assessment and counseling sessions for up to <strong>10 clients per day</strong> to help identify individual rehabilitation needs.</li>
+                  <li>Documented client behavioral patterns and session observations to support wellbeing-oriented intervention planning.</li>
+                  <li>Assisted public education and awareness sessions reaching <strong>100+ participants</strong>, supporting engagement and event coordination.</li>
+                  <li>Maintained strict <strong>confidentiality</strong> when handling sensitive records and communicated professionally across diverse backgrounds.</li>
+                </ul>
+                <div class="tag-row">
+                  <span>Behavioral Observation</span>
+                  <span>Psychological Assessment</span>
+                  <span>Confidentiality</span>
+                  <span>Client Documentation</span>
+                </div>
+              </div>
+
+              <div class="intern-gallery" aria-label="BNN Surabaya internship documentation photos">
+                <figure>
+                  <div class="intern-photo-frame">
+                    <img src="assets/bnn-intern-public/intern-12-2.webp" alt="Mukhammad during an internship discussion at BNN Surabaya, with other participants anonymized" loading="lazy" decoding="async">
+                  </div>
+                  <figcaption>Discussion <span>01</span></figcaption>
+                </figure>
+                <figure>
+                  <div class="intern-photo-frame">
+                    <img src="assets/bnn-intern-public/intern-18-4.webp" alt="Mukhammad during an interview at BNN Surabaya, with the other participant anonymized" loading="lazy" decoding="async">
+                  </div>
+                  <figcaption>Interview <span>02</span></figcaption>
+                </figure>
+                <figure>
+                  <div class="intern-photo-frame">
+                    <img src="assets/bnn-intern-public/intern-25-2.webp" alt="Collage of internship activities and documentation at BNN Surabaya" loading="lazy" decoding="async">
+                  </div>
+                  <figcaption>Activities <span>03</span></figcaption>
+                </figure>
+                <figure>
+                  <div class="intern-photo-frame">
+                    <img src="assets/bnn-intern-public/intern-27-5.webp" alt="Collage of internship activities at BNN Surabaya, with other participants anonymized" loading="lazy" decoding="async">
+                  </div>
+                  <figcaption>Documentation <span>04</span></figcaption>
+                </figure>
+                <figure class="gallery-wide">
+                  <div class="intern-photo-frame">
+                    <img src="assets/bnn-intern-public/intern-28-2.webp" alt="Mukhammad during an internship assessment at BNN Surabaya" loading="lazy" decoding="async">
+                  </div>
+                  <figcaption>Assessment <span>05</span></figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <article class="experience-card reveal" style="--delay: 90ms">
+            <div class="card-topline">
+              <span class="badge badge-subtle">Mentorship &amp; HRIS Exposure</span>
+              <span>Apr 2025 – May 2025</span>
+            </div>
+            <div class="experience-body experience-split experience-split-reverse">
+              <a
+                class="media-frame preview-link odoo-frame"
+                href="https://drive.google.com/file/d/15lB77gnMqdfINWnGH8Koe0kgPEmqAXhX/view?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View Odoo HRIS program evidence"
+              >
+                <img
+                  src="assets/link-previews/odoo-evidence-preview.webp"
+                  alt="Odoo Bootcamp certificate from the linked program evidence"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </a>
+
+              <div class="experience-content">
+                <h3>ERP-HRIS &amp; Talent Management Mentee (Odoo)</h3>
+                <p class="card-org">Sunartha</p>
+                <ul class="clean-list">
+                  <li>Reviewed Odoo Recruitment workflows by tracking candidate applications across selection stages: New, Initial Qualification, Interview, and Contract Proposal.</li>
+                  <li>Studied end-to-end employee lifecycle workflows spanning application processing, candidate selection, job offers, onboarding, attendance, and payroll administration.</li>
+                  <li>Explored working-hour and attendance records in Odoo Attendances, including check-in/check-out logs and overtime approval flows.</li>
+                  <li>Learned payslip validation fundamentals, including mapping payroll components to the Chart of Accounts (COA) and preparing draft accounting journal entries.</li>
+                </ul>
+                <div class="tag-row">
+                  <span>Odoo HRIS/ERP</span>
+                  <span>Recruitment Pipeline</span>
+                  <span>Employee Lifecycle</span>
+                  <span>Attendance &amp; Payroll</span>
+                </div>
+                <div class="resource-links">
+                  <a class="text-link" href="https://drive.google.com/file/d/15lB77gnMqdfINWnGH8Koe0kgPEmqAXhX/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                    Program Evidence <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 05 ORGANIZATIONAL EXPERIENCE -->
+      <section class="section surface-band" id="organization" aria-labelledby="organization-heading">
+        <div class="page-width">
+          <div class="section-heading section-heading-wide reveal">
+            <div>
+              <p class="eyebrow"><span>04</span><span class="eyebrow-line" aria-hidden="true"></span> Organizational Experience</p>
+              <h2 id="organization-heading">Leadership &amp; Coordination</h2>
+            </div>
+          </div>
+
+          <article class="organization-card reveal">
+            <a
+              class="media-frame preview-link org-frame"
+              href="https://www.instagram.com/almidroor/p/DfHDB11SMtq/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View dormitory leadership evidence on Instagram"
+            >
+              <img
+                src="assets/link-previews/dormitory-evidence-preview.webp"
+                alt="Instagram post featuring Mukhammad Iskhaq Khakim at the student dormitory"
+                loading="lazy"
+                decoding="async"
+              >
+            </a>
+
+            <div class="organization-content">
+              <div class="card-topline card-topline-flush">
+                <span class="badge badge-subtle">Student Leadership</span>
+                <span>Feb 2025 – Jan 2026</span>
+              </div>
+              <h3>Chairperson — Student Dormitory / Islamic Boarding Residence</h3>
+              <ul class="clean-list">
+                <li>Coordinated daily operations for <strong>65 residents</strong>, supporting shared residence standards, routines, and accountability.</li>
+                <li>Organized resident <strong>onboarding and orientation</strong>, introducing new members to house guidelines and helping them settle into the community.</li>
+                <li>Prepared and managed <strong>cleaning-duty rosters and shared schedules</strong> to distribute responsibilities fairly across communal facilities.</li>
+                <li>Planned community gatherings and transition events, including welcoming and farewell programs, to strengthen participation and cohesion.</li>
+                <li>Handled routine resident concerns and coordinated follow-up with relevant parties to maintain a structured, supportive living environment.</li>
+              </ul>
+              <div class="resource-links">
+                <a class="text-link" href="https://www.instagram.com/almidroor/p/DfHDB11SMtq/" target="_blank" rel="noopener noreferrer">
+                  View Evidence <span aria-hidden="true">↗</span>
                 </a>
               </div>
             </div>
@@ -153,156 +396,237 @@
         </div>
       </section>
 
-      <section class="section page-width experience-section" id="pengalaman">
-        <div class="section-heading section-heading-wide">
-          <div>
-            <p class="eyebrow"><span>03</span><span class="eyebrow-line"></span> Relevant Experience</p>
-            <h2>Relevant Experience</h2>
-          </div>
-        </div>
-        <div class="experience-grid">
-          <article class="experience-card">
-            <div class="card-topline"><span>Rehabilitation Counselor Intern, BNN Surabaya</span><span>Feb 2025–May 2025</span></div>
-            <div class="intern-gallery" aria-label="Internship photos">
-              <figure>
-                <div class="intern-photo-frame">
-                  <img src="assets/bnn-intern-public/intern-12-2.webp" alt="Mukhammad during an internship discussion at BNN Surabaya, with other participants anonymized" loading="lazy" decoding="async">
-                </div>
-                <figcaption>Internship documentation <span>01</span></figcaption>
-              </figure>
-              <figure>
-                <div class="intern-photo-frame">
-                  <img src="assets/bnn-intern-public/intern-18-4.webp" alt="Mukhammad during an interview at BNN Surabaya, with the other participant anonymized" loading="lazy" decoding="async">
-                </div>
-                <figcaption>Internship documentation <span>02</span></figcaption>
-              </figure>
-              <figure>
-                <div class="intern-photo-frame">
-                  <img src="assets/bnn-intern-public/intern-25-2.webp" alt="Collage of internship activities and documentation at BNN Surabaya" loading="lazy" decoding="async">
-                </div>
-                <figcaption>Internship documentation <span>03</span></figcaption>
-              </figure>
-              <figure>
-                <div class="intern-photo-frame">
-                  <img src="assets/bnn-intern-public/intern-27-5.webp" alt="Collage of internship activities at BNN Surabaya, with other participants anonymized" loading="lazy" decoding="async">
-                </div>
-                <figcaption>Internship documentation <span>04</span></figcaption>
-              </figure>
-              <figure>
-                <div class="intern-photo-frame">
-                  <img src="assets/bnn-intern-public/intern-28-2.webp" alt="Mukhammad during an internship assessment at BNN Surabaya" loading="lazy" decoding="async">
-                </div>
-                <figcaption>Internship documentation <span>05</span></figcaption>
-              </figure>
-            </div>
-            <div class="experience-content">
-              <h3>Rehabilitation Counselor Intern</h3>
-              <ul>
-                <li>Conducted behavioral observations and supported psychological assessment and counseling activities for up to <strong>10 clients per day</strong>, contributing to the identification of individual needs and rehabilitation support.</li>
-                <li>Observed and documented client behavioral needs to support the delivery of wellbeing-oriented rehabilitation interventions.</li>
-                <li>Supported public education and awareness activities reaching <strong>100+ participants</strong>, contributing to participant engagement and event coordination.</li>
-                <li>Maintained <strong>confidentiality</strong> when handling sensitive information and communicated professionally with individuals from diverse backgrounds.</li>
-              </ul>
-              <div class="tag-row"><span>Behavioral assessment</span><span>Psychological assessment</span><span>Confidentiality</span></div>
-            </div>
-          </article>
-
-          <article class="experience-card">
-            <div class="card-topline"><span>ERP-HRIS &amp; Talent Management Mentee (Odoo) | Sunartha</span><span>April 2025 – May 2025</span></div>
-            <div class="photo-slot photo-slot-card has-preview" data-photo="odoo-hris">
-              <a class="photo-preview" href="https://drive.google.com/file/d/15lB77gnMqdfINWnGH8Koe0kgPEmqAXhX/view?usp=sharing" target="_blank" rel="noreferrer">
-                <img src="assets/link-previews/odoo-evidence-preview.webp" alt="Odoo Bootcamp certificate from the linked program evidence" loading="lazy" decoding="async">
-              </a>
-            </div>
-            <div class="experience-content">
-              <ul>
-                <li>Reviewed Odoo Recruitment workflows by tracking candidate applications across selection stages, including New, Initial Qualification, Interview, and Contract Proposal.</li>
-                <li>Studied employee lifecycle processes spanning application processing, candidate selection, job offers, onboarding, attendance, and payroll administration.</li>
-                <li>Explored attendance and working-hour records through Odoo Attendances, including employee check-in/check-out and overtime monitoring and approval workflows.</li>
-                <li>Learned payslip validation concepts, including payroll-component mapping to the Chart of Accounts (COA) and the preparation of draft journal entries for accounting.</li>
-              </ul>
-              <div class="tag-row"><span>Odoo HRIS/ERP</span><span>Recruitment</span><span>Employee lifecycle</span></div>
-              <a class="text-link" href="https://drive.google.com/file/d/15lB77gnMqdfINWnGH8Koe0kgPEmqAXhX/view?usp=sharing" target="_blank" rel="noreferrer">
-                Program Evidence <span aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section organization-section" id="organisasi">
+      <!-- 06 RESEARCH & QUANTITATIVE PSYCHOLOGY -->
+      <section class="section research-section" id="research" aria-labelledby="research-heading">
         <div class="page-width">
-          <div class="section-heading section-heading-wide">
+          <div class="section-heading section-heading-wide reveal">
             <div>
-              <p class="eyebrow"><span>04</span><span class="eyebrow-line"></span> Organizational Experiences</p>
-              <h2>Organizational Experiences</h2>
+              <p class="eyebrow"><span>05</span><span class="eyebrow-line" aria-hidden="true"></span> Research &amp; Quantitative Psychology</p>
+              <h2 id="research-heading">
+                Undergraduate Thesis &amp;<br><span>Published Research</span>
+              </h2>
             </div>
+            <p class="section-aside">
+              Applying psychological measurement and quantitative methods to understand patterns in human behavior.
+            </p>
           </div>
-          <article class="organization-card">
-            <div class="photo-slot organization-photo has-preview" data-photo="student-dormitory">
-              <a class="photo-preview" href="https://www.instagram.com/almidroor/p/DfHDB11SMtq/" target="_blank" rel="noreferrer">
-                <img src="assets/link-previews/dormitory-evidence-preview.webp" alt="Instagram graduation post featuring Mukhammad Iskhaq Khakim" loading="lazy" decoding="async">
-              </a>
+
+          <article class="research-feature reveal">
+            <div class="research-meta-bar">
+              <span class="badge badge-accent">Peer-Reviewed Publication · 2026</span>
+              <span class="research-journal-short">ACTIVE Journal · Vol. 15, Issue 2 (pp. 611–619)</span>
             </div>
-            <div class="organization-content">
-              <div class="card-topline"><span>Chairperson Student Dormitory / Islamic Boarding Residence</span><span>Feb 2025 – Jan 2026</span></div>
-              <ul>
-                <li>Coordinated the day-to-day activities of <strong>65 residents</strong>, supporting compliance with shared residence rules, routines, and community standards.</li>
-                <li>Organized resident <strong>onboarding and orientation</strong>, including welcoming new residents, communicating house rules, and helping them adapt to the living environment.</li>
-                <li>Prepared and coordinated <strong>cleaning-duty rosters and shared schedules</strong> to distribute responsibilities and maintain orderly communal facilities.</li>
-                <li>Coordinated resident gatherings and transition events, including welcoming and farewell activities, to support communication, participation, and community cohesion.</li>
-                <li>Addressed routine resident concerns and coordinated follow-up with relevant parties to maintain a structured and supportive residential environment.</li>
-              </ul>
-              <a class="text-link" href="https://www.instagram.com/almidroor/p/DfHDB11SMtq/" target="_blank" rel="noreferrer">
-                Evidence <span aria-hidden="true">↗</span>
-              </a>
+
+            <div class="research-header">
+              <h3>Social Anxiety Typologies in Gamers: A Latent Class Analysis Approach</h3>
+              <p class="research-authors">
+                <strong>Authors:</strong> Mukhammad Iskhaq Khakim &amp; Rizky Putra Santosa
+                <span aria-hidden="true">·</span>
+                <em>ACTIVE: Journal of Physical Education, Sport, Health and Recreation</em>, Vol. 15, Issue 2 (2026), pp. 611–619
+              </p>
+              <p class="research-doi-line">
+                DOI: <a href="https://doi.org/10.15294/active.v15i2.48142" target="_blank" rel="noopener noreferrer">10.15294/active.v15i2.48142</a>
+              </p>
+            </div>
+
+            <!-- Research Metrics Strip -->
+            <div class="research-metrics" aria-label="Study key parameters">
+              <div class="research-metric reveal" style="--delay: 40ms">
+                <span class="rm-value">13,050</span>
+                <span class="rm-label">Gamers Analyzed</span>
+                <span class="rm-sub">Secondary open-access dataset</span>
+              </div>
+              <div class="research-metric reveal" style="--delay: 110ms">
+                <span class="rm-value">17 Items</span>
+                <span class="rm-label">SPIN Indicators</span>
+                <span class="rm-sub">Recoded into binary variables</span>
+              </div>
+              <div class="research-metric reveal" style="--delay: 180ms">
+                <span class="rm-value">5 Classes</span>
+                <span class="rm-label">Latent Profiles</span>
+                <span class="rm-sub">Selected via AIC, BIC &amp; entropy</span>
+              </div>
+            </div>
+
+            <!-- Overview + CV Achievement Statement -->
+            <div class="research-overview-grid">
+              <div class="research-block reveal">
+                <h4>Research Overview</h4>
+                <p>
+                  Conducted a quantitative psychological study examining heterogeneous patterns of social
+                  anxiety among gamers using <strong>Latent Class Analysis (LCA)</strong>. Rather than treating
+                  social anxiety as a uniform experience across individuals, the study investigated whether
+                  symptom responses differentiated into distinct latent profiles.
+                </p>
+              </div>
+              <div class="research-block research-block-highlight reveal" style="--delay: 90ms">
+                <h4>Achievement Summary</h4>
+                <p>
+                  Developed and published a quantitative psychological study using Latent Class Analysis (LCA)
+                  on 13,050 gamers, analyzing 17 binary SPIN indicators to identify five distinct social anxiety
+                  profiles. Applied model-fit evaluation using AIC, BIC, and entropy to support latent profile
+                  selection.
+                </p>
+              </div>
+            </div>
+
+            <!-- Methodology Pipeline -->
+            <div class="research-subsection reveal">
+              <div class="subsection-head">
+                <h4>Methodology &amp; Psychometric Workflow</h4>
+                <p>Categorical modeling pipeline from open-access data preparation to profile interpretation.</p>
+              </div>
+              <ol class="methodology-steps">
+                <li class="reveal" style="--delay: 40ms">
+                  <span class="step-num">01</span>
+                  <h5>Data Source</h5>
+                  <p>Utilized secondary open-access data comprising 13,050 gamers.</p>
+                </li>
+                <li class="reveal" style="--delay: 90ms">
+                  <span class="step-num">02</span>
+                  <h5>SPIN Measurement</h5>
+                  <p>Applied the existing 17-item Social Phobia Inventory (SPIN) as the primary instrument.</p>
+                </li>
+                <li class="reveal" style="--delay: 140ms">
+                  <span class="step-num">03</span>
+                  <h5>Binary Recoding</h5>
+                  <p>Recoded the 17 SPIN items into binary indicators to support categorical LCA modeling.</p>
+                </li>
+                <li class="reveal" style="--delay: 190ms">
+                  <span class="step-num">04</span>
+                  <h5>Latent Modeling</h5>
+                  <p>Fitted Latent Class Analysis to detect unobserved subgroups based on response patterns.</p>
+                </li>
+                <li class="reveal" style="--delay: 240ms">
+                  <span class="step-num">05</span>
+                  <h5>Model Evaluation</h5>
+                  <p>Compared candidate solutions via AIC, BIC, and entropy; examined demographic &amp; gaming traits.</p>
+                </li>
+              </ol>
+            </div>
+
+            <!-- Five Latent Profiles -->
+            <div class="research-subsection reveal">
+              <div class="subsection-head">
+                <h4>Key Findings — Five-Class Structure</h4>
+                <p>
+                  Symptom-response patterns separated into five distinct profiles, highlighting a notable
+                  distinction between performance-related fear and discomfort in social interactions.
+                </p>
+              </div>
+              <div class="profiles-grid">
+                <div class="profile-card reveal" style="--delay: 40ms">
+                  <span class="profile-index">Profile 01</span>
+                  <h5>Minimal Anxiety</h5>
+                  <p>Consistently low endorsement across social anxiety symptom indicators.</p>
+                </div>
+                <div class="profile-card reveal" style="--delay: 90ms">
+                  <span class="profile-index">Profile 02</span>
+                  <h5>Performance Anxiety</h5>
+                  <p>Distinct response pattern centered on performance-related fear and evaluation concerns.</p>
+                </div>
+                <div class="profile-card reveal" style="--delay: 140ms">
+                  <span class="profile-index">Profile 03</span>
+                  <h5>Moderate Anxiety</h5>
+                  <p>Moderate symptom endorsement distributed across multiple social anxiety items.</p>
+                </div>
+                <div class="profile-card reveal" style="--delay: 190ms">
+                  <span class="profile-index">Profile 04</span>
+                  <h5>Interaction Anxiety</h5>
+                  <p>Elevated discomfort specifically associated with interpersonal and social interaction settings.</p>
+                </div>
+                <div class="profile-card reveal" style="--delay: 240ms">
+                  <span class="profile-index">Profile 05</span>
+                  <h5>Severe Anxiety</h5>
+                  <p>Broadly elevated endorsement across both performance and social interaction indicators.</p>
+                </div>
+              </div>
+              <p class="method-note">
+                <strong>Methodological note:</strong> The five classes represent statistical profiles of
+                symptom-response patterns rather than clinical diagnoses. This study applies the existing
+                17-item SPIN instrument within a latent class modeling framework; it does not develop or
+                validate the instrument itself.
+              </p>
+            </div>
+
+            <!-- Quantitative Capabilities + Links -->
+            <div class="research-footer">
+              <div class="tag-row">
+                <span>Psychometrics</span>
+                <span>Quantitative Research</span>
+                <span>Latent Class Analysis</span>
+                <span>Categorical Data Analysis</span>
+                <span>Variable Coding</span>
+                <span>Model Comparison (AIC / BIC / Entropy)</span>
+                <span>Reproducible Documentation</span>
+              </div>
+              <div class="research-actions">
+                <a class="button button-primary" href="https://doi.org/10.15294/active.v15i2.48142" target="_blank" rel="noopener noreferrer">
+                  Published Article / DOI <span aria-hidden="true">↗</span>
+                </a>
+                <a class="button button-secondary" href="https://github.com/kingkhakim/Social-Anxiety-Typologies-in-Gamers-A-Latent-Class-Analysis-Approach" target="_blank" rel="noopener noreferrer">
+                  GitHub Repository <span aria-hidden="true">↗</span>
+                </a>
+              </div>
             </div>
           </article>
         </div>
       </section>
 
-      <section class="section project-section page-width" id="proyek">
-        <div class="section-heading section-heading-wide">
+      <!-- 07 HR & RELEVANT PROJECTS -->
+      <section class="section page-width" id="projects" aria-labelledby="projects-heading">
+        <div class="section-heading section-heading-wide reveal">
           <div>
-            <p class="eyebrow"><span>05</span><span class="eyebrow-line"></span> HR &amp; Relevant Projects</p>
-            <h2>HR &amp; Relevant Projects</h2>
+            <p class="eyebrow"><span>06</span><span class="eyebrow-line" aria-hidden="true"></span> HR &amp; Relevant Projects</p>
+            <h2 id="projects-heading">Applied HR &amp; Analytics Work</h2>
           </div>
+          <p class="section-aside">
+            Independent builds and explicitly labeled simulated case studies applying analytics to HR workflows.
+          </p>
         </div>
-        <article class="project-featured" aria-labelledby="people-analytics-title">
+
+        <!-- Featured Looker Studio Dashboard -->
+        <article class="project-featured reveal" aria-labelledby="people-analytics-title">
           <div class="project-featured-copy">
-            <p class="project-type">People Analytics · Independent Project</p>
+            <p class="meta-label">People Analytics · Independent Project</p>
             <h3 id="people-analytics-title">HR People Analytics &amp; Workforce Interactive Dashboard</h3>
             <p class="project-data">
-              <strong>Data Source:</strong> Human Resources Dataset v14 (<code>HRDataset_v14</code>, 311 Records)
+              <strong>Dataset:</strong> <code>HRDataset_v14</code> (311 Records)
               <span aria-hidden="true">·</span>
-              <strong>Tech Stack:</strong> Microsoft Excel, Google Sheets, Looker Studio
+              <strong>Tools:</strong> Microsoft Excel, Google Sheets, Looker Studio
             </p>
             <div class="project-story-grid">
-              <section class="project-story">
+              <div class="project-story">
                 <h4>Situation</h4>
-                <p>Raw HR records (<strong>311 rows, 36 variables</strong>) contained formatting inconsistencies—including trailing spaces across <strong>209 department entries</strong> and <strong>135 gender entries</strong>, non-standard date strings, and unsegmented attrition metrics—preventing direct executive reporting without a SQL database.</p>
-              </section>
-              <section class="project-story">
+                <p>Raw HR records (311 rows, 36 variables) contained trailing spaces across 209 department and 135 gender entries, inconsistent date strings, and unsegmented attrition metrics.</p>
+              </div>
+              <div class="project-story">
                 <h4>Task</h4>
-                <p>Build an end-to-end <strong>spreadsheet-to-BI analytics pipeline</strong> capable of cleaning, validating, and visualizing core People Analytics KPIs (headcount trends, turnover drivers, recruitment quality, and compensation benchmarks) in an interactive <strong>Looker Studio</strong> report.</p>
-              </section>
-              <section class="project-story">
+                <p>Build a spreadsheet-to-BI pipeline to clean, validate, and visualize core KPIs—headcount, turnover drivers, recruitment quality, and compensation—in Looker Studio.</p>
+              </div>
+              <div class="project-story">
                 <h4>Action</h4>
-                <p>Executed formula-based <strong>ETL data cleaning</strong> in <strong>Microsoft Excel</strong>, built a validated <strong><code>Master_Data</code> sheet (43 features)</strong> with automated QA checks, connected the data source to <strong>Looker Studio</strong>, and developed <strong>5 Calculated Fields</strong> plus global report-level filters across a multi-page dashboard layout.</p>
-              </section>
-              <section class="project-story">
+                <p>Applied formula-based ETL cleaning in Excel, created a validated <code>Master_Data</code> sheet (43 features) with QA checks, and added 5 calculated fields plus global report filters.</p>
+              </div>
+              <div class="project-story">
                 <h4>Result</h4>
-                <p>Delivered a fully interactive <strong>3-page HR Analytics Dashboard</strong> that reduced manual reporting effort and surfaced critical workforce insights across <strong>207 active employees</strong>, <strong>104 historical exits (33.44% attrition)</strong>, <strong>6 departments</strong>, and <strong>21 supervisors</strong>, ready for real-time filtering by HR stakeholders.</p>
-              </section>
+                <p>Delivered a 3-page interactive dashboard covering 207 active employees, 104 historical exits (33.44% attrition), 6 departments, and 21 supervisors.</p>
+              </div>
             </div>
-            <div class="project-featured-links">
-              <a class="text-link" href="https://www.kaggle.com/datasets/rhuebner/human-resources-data-set/data" target="_blank" rel="noopener noreferrer">Source dataset <span aria-hidden="true">↗</span></a>
+            <div class="resource-links">
+              <a class="text-link" href="https://www.kaggle.com/datasets/rhuebner/human-resources-data-set/data" target="_blank" rel="noopener noreferrer">
+                Source Dataset <span aria-hidden="true">↗</span>
+              </a>
+              <a class="text-link" href="https://datastudio.google.com/reporting/6c47ff76-aae7-4bfb-8c6a-d3f4119c2cb0" target="_blank" rel="noopener noreferrer">
+                Open Full Report <span aria-hidden="true">↗</span>
+              </a>
             </div>
           </div>
+
           <div class="project-dashboard">
             <div class="project-dashboard-heading">
-              <span>Interactive · Looker Studio</span>
-              <a href="https://datastudio.google.com/reporting/6c47ff76-aae7-4bfb-8c6a-d3f4119c2cb0" target="_blank" rel="noopener noreferrer">Open report <span aria-hidden="true">↗</span></a>
+              <span>Interactive Embed · Looker Studio</span>
+              <a href="https://datastudio.google.com/reporting/6c47ff76-aae7-4bfb-8c6a-d3f4119c2cb0" target="_blank" rel="noopener noreferrer">Open report ↗</a>
             </div>
             <div class="dashboard-embed-frame">
               <iframe
@@ -310,7 +634,6 @@
                 src="https://datastudio.google.com/embed/reporting/6c47ff76-aae7-4bfb-8c6a-d3f4119c2cb0/page/lGJFG"
                 width="600"
                 height="550"
-                frameborder="0"
                 style="border:0"
                 allowfullscreen
                 loading="lazy"
@@ -320,201 +643,351 @@
             </div>
           </div>
         </article>
+
+        <!-- Secondary Project Cards -->
         <div class="project-grid">
-          <article class="project-card">
-            <div class="photo-slot photo-slot-card has-preview" data-photo="recruitment-scorecard">
-              <a class="photo-preview" href="https://docs.google.com/spreadsheets/d/1lWGVKiuy7DLgEK3SlTdiBeJAZVFQGq0r/edit?gid=843362637#gid=843362637" target="_blank" rel="noreferrer">
-                <img src="assets/link-previews/recruitment-scorecard-preview.webp" alt="Anonymized candidate scorecard preview from the linked workbook" loading="lazy" decoding="async">
-              </a>
-            </div>
+          <article class="project-card reveal">
+            <a
+              class="media-frame preview-link project-thumb"
+              href="https://docs.google.com/spreadsheets/d/1lWGVKiuy7DLgEK3SlTdiBeJAZVFQGq0r/edit?gid=843362637#gid=843362637"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Recruitment Scorecard workbook"
+            >
+              <img
+                src="assets/link-previews/recruitment-scorecard-preview.webp"
+                alt="Anonymized candidate scorecard preview from the linked workbook"
+                loading="lazy"
+                decoding="async"
+              >
+            </a>
             <div class="project-content">
-              <p class="project-type">Independent Project</p>
+              <p class="meta-label">Independent Project</p>
               <h3>Recruitment &amp; Selection Case Study</h3>
-              <ul class="project-highlights">
-                <li>Designed a competency-based candidate scorecard to standardize candidate evaluation criteria and support more consistent, evidence-based selection decisions.</li>
-                <li>Developed job simulation assessments (role-play and business case) and structured competency-based interview (CBI) questions using the STAR framework.</li>
-                <li>Applied Pearson correlation as a people analytics approach to examine the relationship between recruitment assessment scores and employee performance appraisal results as an indicator of Quality of Hire.</li>
+              <ul class="clean-list">
+                <li>Designed a competency-based candidate scorecard to standardize evaluation criteria and support evidence-based selection decisions.</li>
+                <li>Developed job simulation assessments (role-play and business case) and structured STAR-based competency interviews (CBI).</li>
+                <li>Applied Pearson correlation to examine the link between assessment scores and performance appraisal results as a Quality of Hire indicator.</li>
               </ul>
-              <a class="text-link" href="https://docs.google.com/spreadsheets/d/1lWGVKiuy7DLgEK3SlTdiBeJAZVFQGq0r/edit?gid=843362637#gid=843362637" target="_blank" rel="noreferrer">Recruitment Scorecard &amp; Assessment Workbook <span aria-hidden="true">↗</span></a>
+              <div class="resource-links">
+                <a class="text-link" href="https://docs.google.com/spreadsheets/d/1lWGVKiuy7DLgEK3SlTdiBeJAZVFQGq0r/edit?gid=843362637#gid=843362637" target="_blank" rel="noopener noreferrer">
+                  Assessment Workbook <span aria-hidden="true">↗</span>
+                </a>
+              </div>
             </div>
           </article>
 
-          <article class="project-card">
-            <div class="photo-slot photo-slot-card has-preview" data-photo="organizational-development">
-              <a class="photo-preview" href="https://lnkd.in/p/gn3D6GGi" target="_blank" rel="noreferrer">
-                <img src="assets/link-previews/organizational-development-preview.webp" alt="Cover of the linked Organizational Development portfolio document" loading="lazy" decoding="async">
-              </a>
-            </div>
+          <article class="project-card reveal" style="--delay: 80ms">
+            <a
+              class="media-frame preview-link project-thumb"
+              href="https://lnkd.in/p/gn3D6GGi"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View Organizational Development portfolio document"
+            >
+              <img
+                src="assets/link-previews/organizational-development-preview.webp"
+                alt="Cover of the linked Organizational Development portfolio document"
+                loading="lazy"
+                decoding="async"
+              >
+            </a>
             <div class="project-content">
-              <p class="project-type">Project – Simulated Case Study</p>
+              <p class="meta-label">Simulated Case Study · Independent</p>
               <h3>Organizational Development: From Diagnosis to Measurable Change</h3>
-              <ul class="project-highlights">
-                <li>Developed an end-to-end simulated organizational development case covering organizational diagnosis, intervention planning, implementation, evaluation, and change adoption.</li>
-                <li>Structured the case using the <strong>Research–Action Model</strong> and <strong>PDCA</strong> to connect organizational assessment with root-cause analysis and improvement planning.</li>
-                <li>Designed proposed interventions addressing employee engagement, role clarity, management consistency, and cross-functional collaboration.</li>
-                <li>Incorporated <strong>Kotter’s 8-Step Model, Lewin’s Change Model, Kirkpatrick’s Model, Balanced Scorecard,</strong> and <strong>ROI evaluation</strong> to frame change implementation and outcome measurement.</li>
-                <li><strong>Portfolio disclosure:</strong> This is a simulated case study; the organization and case data are not represented as an actual client engagement.</li>
+              <ul class="clean-list">
+                <li>Built an end-to-end simulated OD case spanning diagnosis, intervention design, implementation planning, evaluation, and change adoption.</li>
+                <li>Structured using the <strong>Research–Action Model</strong> and <strong>PDCA</strong>, framing proposed interventions around engagement, role clarity, and cross-functional collaboration.</li>
+                <li>Applied <strong>Kotter&apos;s 8-Step, Lewin&apos;s Change, Kirkpatrick&apos;s Model, Balanced Scorecard,</strong> and <strong>ROI evaluation</strong> frameworks.</li>
               </ul>
-              <a class="text-link" href="https://lnkd.in/p/gn3D6GGi" target="_blank" rel="noreferrer">
-                View Portfolio <span aria-hidden="true">↗</span>
-              </a>
+              <p class="disclosure-note">
+                <strong>Disclosure:</strong> Simulated case study; the organization and data do not represent an actual client engagement.
+              </p>
+              <div class="resource-links">
+                <a class="text-link" href="https://lnkd.in/p/gn3D6GGi" target="_blank" rel="noopener noreferrer">
+                  View Portfolio <span aria-hidden="true">↗</span>
+                </a>
+              </div>
             </div>
           </article>
 
-          <article class="project-card">
-            <div class="photo-slot photo-slot-card has-preview" data-photo="epps-digitization">
-              <a class="photo-preview" href="https://ugems9mzyqypo3zy5mhu6d.streamlit.app/" target="_blank" rel="noreferrer">
-                <img src="assets/link-previews/epps-demo-preview.webp" alt="Screenshot of the linked EPPS Psychological Test System" loading="lazy" decoding="async">
-              </a>
-            </div>
+          <article class="project-card project-card-horizontal reveal">
+            <a
+              class="media-frame preview-link project-thumb-wide"
+              href="https://ugems9mzyqypo3zy5mhu6d.streamlit.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open EPPS Psychological Assessment Digitization demo"
+            >
+              <img
+                src="assets/link-previews/epps-demo-preview.webp"
+                alt="Screenshot of the linked EPPS Psychological Test System"
+                loading="lazy"
+                decoding="async"
+              >
+            </a>
             <div class="project-content">
-              <p class="project-type">Bangkit Academy – Machine Learning Project</p>
+              <p class="meta-label">Bangkit Academy · Independent Prototype</p>
               <h3>EPPS Psychological Assessment Digitization</h3>
-              <ul class="project-highlights">
-                <li>Developed a prototype to digitize the <strong>EPPS psychological assessment</strong>, with automated scoring and visual analytics to demonstrate a more streamlined assessment workflow.</li>
-                <li>Applied <strong>Python, data manipulation,</strong> and TensorFlow-based machine learning workflows through technical training and hands-on project work.</li>
+              <ul class="clean-list">
+                <li>Built a Streamlit prototype digitizing the <strong>EPPS psychological assessment</strong> with automated scoring and visual analytics to streamline manual assessment workflows.</li>
+                <li>Applied <strong>Python, data manipulation,</strong> and TensorFlow-based machine learning fundamentals developed during Bangkit Academy training.</li>
               </ul>
-              <div class="project-links">
-                <a class="text-link" href="https://ugems9mzyqypo3zy5mhu6d.streamlit.app/" target="_blank" rel="noreferrer">Project Demo <span aria-hidden="true">↗</span></a>
-                <a class="text-link" href="https://drive.google.com/file/d/1eQGflBq4f7SakZQq2D9blu-HHhd9wZi0/view?usp=sharing" target="_blank" rel="noreferrer">Bangkit Certificate <span aria-hidden="true">↗</span></a>
+              <div class="resource-links">
+                <a class="text-link" href="https://ugems9mzyqypo3zy5mhu6d.streamlit.app/" target="_blank" rel="noopener noreferrer">
+                  Live Demo <span aria-hidden="true">↗</span>
+                </a>
+                <a class="text-link" href="https://drive.google.com/file/d/1eQGflBq4f7SakZQq2D9blu-HHhd9wZi0/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                  Bangkit Certificate <span aria-hidden="true">↗</span>
+                </a>
               </div>
             </div>
           </article>
         </div>
       </section>
 
-      <section class="section focus-section skills-section" id="keahlian">
+      <!-- 08 SKILLS & TECHNICAL CAPABILITIES -->
+      <section class="section surface-band" id="skills" aria-labelledby="skills-heading">
         <div class="page-width skills-layout">
           <div>
-            <div class="section-heading">
-              <p class="eyebrow"><span>06</span><span class="eyebrow-line"></span> Skills</p>
-              <h2>Skills</h2>
+            <div class="section-heading reveal">
+              <p class="eyebrow"><span>07</span><span class="eyebrow-line" aria-hidden="true"></span> Skills &amp; Capabilities</p>
+              <h2 id="skills-heading">Interdisciplinary Toolkit</h2>
             </div>
-            <div class="skill-groups">
-              <div class="skill-group">
-                <h3>Language</h3>
-                <p>Indonesia (Native), English (TEP 499)</p>
+
+            <div class="skills-categories">
+              <div class="skill-card reveal" style="--delay: 40ms">
+                <h3>Psychology &amp; Research</h3>
+                <ul class="skill-list">
+                  <li>Psychological Assessment</li>
+                  <li>Psychometrics</li>
+                  <li>Behavioral Observation</li>
+                  <li>Quantitative Research</li>
+                  <li>Latent Class Analysis</li>
+                </ul>
               </div>
-              <div class="skill-group">
-                <h3>Software</h3>
-                <p>Excel (VLOOKUP,XLOOKUP, PIVOT, Data Visualization), Odoo (Beginner), ChatGPT</p>
+
+              <div class="skill-card reveal" style="--delay: 100ms">
+                <h3>Human Resources</h3>
+                <ul class="skill-list">
+                  <li>Recruitment &amp; Selection</li>
+                  <li>HR Administration</li>
+                  <li>Employee Lifecycle</li>
+                  <li>HRIS / ERP Exposure</li>
+                  <li>Organizational Development</li>
+                </ul>
+              </div>
+
+              <div class="skill-card reveal" style="--delay: 160ms">
+                <h3>Data &amp; Technology</h3>
+                <ul class="skill-list">
+                  <li>Microsoft Excel (VLOOKUP, XLOOKUP, Pivot Tables, Visualization)</li>
+                  <li>Google Sheets</li>
+                  <li>Looker Studio</li>
+                  <li>Python</li>
+                  <li>Odoo HRIS/ERP (Beginner)</li>
+                  <li>ChatGPT</li>
+                </ul>
+              </div>
+
+              <div class="skill-card reveal" style="--delay: 220ms">
+                <h3>Languages</h3>
+                <ul class="skill-list">
+                  <li>Indonesian (Native)</li>
+                  <li>English (TEP 499)</li>
+                </ul>
               </div>
             </div>
           </div>
-          <div class="skills-photo-column">
-            <div class="photo-slot skills-photo has-photo" data-photo="skills-tools">
-              <img src="assets/skills-tools.svg" alt="Canva, Google Data Studio, Odoo, Excel, and ChatGPT" loading="lazy" decoding="async">
+
+          <div class="skills-visual reveal-media">
+            <div class="media-frame skills-photo">
+              <img
+                src="assets/skills-tools.svg"
+                alt="Canva, Google Data Studio, Odoo, Excel, and ChatGPT icons"
+                loading="lazy"
+                decoding="async"
+              >
             </div>
-            <p class="photo-caption">Software</p>
+            <p class="caption-note">Core software &amp; productivity ecosystem</p>
           </div>
         </div>
       </section>
 
-      <section class="section page-width certification-section" id="sertifikasi">
-        <div class="section-heading section-heading-wide">
+      <!-- 09 CERTIFICATIONS -->
+      <section class="section page-width" id="certifications" aria-labelledby="certifications-heading">
+        <div class="section-heading section-heading-wide reveal">
           <div>
-            <p class="eyebrow"><span>07</span><span class="eyebrow-line"></span> Certifications &amp; Professional Development</p>
-            <h2>Certifications &amp;<br><span>Professional Development</span></h2>
+            <p class="eyebrow"><span>08</span><span class="eyebrow-line" aria-hidden="true"></span> Certifications</p>
+            <h2 id="certifications-heading">
+              Certifications &amp;<br><span>Professional Development</span>
+            </h2>
           </div>
         </div>
+
         <div class="certification-grid">
-          <article class="certification-card">
-            <div class="photo-slot photo-slot-certificate has-preview" data-photo="certificate-od">
-            <a class="photo-preview" href="http://ude.my/UC-cd88ffc8-db0c-48c7-88a7-39335121e927" target="_blank" rel="noreferrer">
+          <article class="certification-card reveal">
+            <a
+              class="media-frame preview-link cert-thumb"
+              href="http://ude.my/UC-cd88ffc8-db0c-48c7-88a7-39335121e927"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Organizational Development Udemy credential"
+            >
               <img src="assets/link-previews/od-certificate-preview.webp" alt="Organizational Development Udemy certificate" loading="lazy" decoding="async">
             </a>
+            <div class="cert-copy">
+              <p class="meta-label">Sep 2026</p>
+              <h3>Organizational Development: OD for HR &amp; Change Leaders</h3>
+              <p class="cert-issuer">Udemy – PapaHR</p>
+              <p class="cert-id">ID: UC-cd88ffc8-db0c-48c7-88a7-39335121e927</p>
+              <a class="text-link" href="http://ude.my/UC-cd88ffc8-db0c-48c7-88a7-39335121e927" target="_blank" rel="noopener noreferrer">
+                Verify Credential <span aria-hidden="true">↗</span>
+              </a>
             </div>
-          <div>
-            <p class="project-type">Sep 2026</p>
-            <h3>Organizational Development: OD for HR &amp; Change Leaders, Udemy – PapaHR</h3>
-            <a href="http://ude.my/UC-cd88ffc8-db0c-48c7-88a7-39335121e927" target="_blank" rel="noreferrer">Credential ↗</a>
-            <p>Credential ID: UC-cd88ffc8-db0c-48c7-88a7-39335121e927</p>
-          </div>
           </article>
-          <article class="certification-card">
-            <div class="photo-slot photo-slot-certificate has-preview" data-photo="certificate-sap-explorers">
-            <a class="photo-preview" href="https://github.com/kingkhakim/SAP-Analytics-Cloud-COVID19-Dashboard" target="_blank" rel="noreferrer">
-              <img src="assets/link-previews/sap-dashboard-preview.webp" alt="Dashboard screenshot from the linked SAP Analytics Cloud project" loading="lazy" decoding="async">
-            </a>
-            </div>
-          <div>
-            <p class="project-type">July 2026</p>
-            <h3>SAP Analytics Cloud, SAP ASEAN Data Science Explorers</h3>
-            <a href="https://github.com/kingkhakim/SAP-Analytics-Cloud-COVID19-Dashboard" target="_blank" rel="noreferrer">SAP Analytics Cloud COVID19 Dashboard ↗</a>
-          </div>
-          </article>
-          <article class="certification-card">
-            <div class="photo-slot photo-slot-certificate has-preview" data-photo="certificate-sap-analytics">
-            <a class="photo-preview" href="https://www.udemy.com/certificate/UC-317002cf-43bc-4b96-a8cd-5f58b061de4e/" target="_blank" rel="noreferrer">
+
+          <article class="certification-card reveal" style="--delay: 70ms">
+            <a
+              class="media-frame preview-link cert-thumb"
+              href="https://www.udemy.com/certificate/UC-317002cf-43bc-4b96-a8cd-5f58b061de4e/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open SAP Analytics Cloud Udemy credential"
+            >
               <img src="assets/link-previews/sap-analytics-certificate-preview.webp" alt="SAP Analytics Cloud Udemy certificate" loading="lazy" decoding="async">
             </a>
+            <div class="cert-copy">
+              <p class="meta-label">Aug 2026</p>
+              <h3>The Complete SAP Analytics Cloud Course 2026</h3>
+              <p class="cert-issuer">Udemy</p>
+              <p class="cert-id">ID: UC-317002cf-43bc-4b96-a8cd-5f58b061de4e</p>
+              <a class="text-link" href="https://www.udemy.com/certificate/UC-317002cf-43bc-4b96-a8cd-5f58b061de4e/" target="_blank" rel="noopener noreferrer">
+                Verify Credential <span aria-hidden="true">↗</span>
+              </a>
             </div>
-          <div>
-            <p class="project-type">Aug 2026</p>
-            <h3>The Complete SAP Analytics Cloud Course 2026, Udemy</h3>
-            <a href="https://www.udemy.com/certificate/UC-317002cf-43bc-4b96-a8cd-5f58b061de4e/" target="_blank" rel="noreferrer">Credential ↗</a>
-            <p>Credential ID: UC-317002cf-43bc-4b96-a8cd-5f58b061de4e</p>
-          </div>
           </article>
-          <article class="certification-card">
-            <div class="photo-slot photo-slot-certificate has-preview" data-photo="certificate-s4hana">
-            <a class="photo-preview" href="https://www.udemy.com/certificate/UC-7c80a1ae-5cc3-42b6-b778-4320d44e46ec/" target="_blank" rel="noreferrer">
+
+          <article class="certification-card reveal">
+            <a
+              class="media-frame preview-link cert-thumb"
+              href="https://github.com/kingkhakim/SAP-Analytics-Cloud-COVID19-Dashboard"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View SAP Analytics Cloud COVID-19 Dashboard repository"
+            >
+              <img src="assets/link-previews/sap-dashboard-preview.webp" alt="Dashboard screenshot from the linked SAP Analytics Cloud project" loading="lazy" decoding="async">
+            </a>
+            <div class="cert-copy">
+              <p class="meta-label">Jul 2026</p>
+              <h3>SAP Analytics Cloud — SAP ASEAN Data Science Explorers</h3>
+              <p class="cert-issuer">SAP ASEAN</p>
+              <a class="text-link" href="https://github.com/kingkhakim/SAP-Analytics-Cloud-COVID19-Dashboard" target="_blank" rel="noopener noreferrer">
+                View Dashboard Project <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="certification-card reveal" style="--delay: 70ms">
+            <a
+              class="media-frame preview-link cert-thumb"
+              href="https://www.udemy.com/certificate/UC-7c80a1ae-5cc3-42b6-b778-4320d44e46ec/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open SAP S/4HANA Udemy credential"
+            >
               <img src="assets/link-previews/sap-s4hana-certificate-preview.webp" alt="SAP S/4HANA Udemy certificate" loading="lazy" decoding="async">
             </a>
+            <div class="cert-copy">
+              <p class="meta-label">Sep 2025</p>
+              <h3>The Ultimate SAP S/4HANA Course 2026: From Zero to Expert</h3>
+              <p class="cert-issuer">Udemy</p>
+              <p class="cert-id">ID: UC-7c80a1ae-5cc3-42b6-b778-4320d44e46ec</p>
+              <a class="text-link" href="https://www.udemy.com/certificate/UC-7c80a1ae-5cc3-42b6-b778-4320d44e46ec/" target="_blank" rel="noopener noreferrer">
+                Verify Credential <span aria-hidden="true">↗</span>
+              </a>
             </div>
-          <div>
-            <p class="project-type">Sep 2025</p>
-            <h3>The Ultimate SAP S/4HANA Course 2026: From Zero to Expert, Udemy</h3>
-            <a href="https://www.udemy.com/certificate/UC-7c80a1ae-5cc3-42b6-b778-4320d44e46ec/" target="_blank" rel="noreferrer">Credential ↗</a>
-            <p>Credential ID: UC-7c80a1ae-5cc3-42b6-b778-4320d44e46ec</p>
-          </div>
           </article>
-          <article class="certification-card">
-            <div class="photo-slot photo-slot-certificate has-preview" data-photo="certificate-bangkit">
-            <a class="photo-preview" href="https://drive.google.com/file/d/1eQGflBq4f7SakZQq2D9blu-HHhd9wZi0/view?usp=sharing" target="_blank" rel="noreferrer">
+
+          <article class="certification-card certification-card-wide reveal">
+            <a
+              class="media-frame preview-link cert-thumb"
+              href="https://drive.google.com/file/d/1eQGflBq4f7SakZQq2D9blu-HHhd9wZi0/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Bangkit Academy certificate"
+            >
               <img src="assets/link-previews/bangkit-certificate-preview.webp" alt="Bangkit Academy certificate preview" loading="lazy" decoding="async">
             </a>
+            <div class="cert-copy">
+              <p class="meta-label">Sep 2024 – Dec 2024</p>
+              <h3>Machine Learning — Bangkit Academy</h3>
+              <p class="cert-issuer">Led by Google, GoTo, and Traveloka</p>
+              <a class="text-link" href="https://drive.google.com/file/d/1eQGflBq4f7SakZQq2D9blu-HHhd9wZi0/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                View Certificate <span aria-hidden="true">↗</span>
+              </a>
             </div>
-          <div>
-            <p class="project-type">Sep 2024 – Dec 2024</p>
-            <h3>Machine Learning, Bangkit Academy (Google, GoTo, and Traveloka)</h3>
-            <a href="https://drive.google.com/file/d/1eQGflBq4f7SakZQq2D9blu-HHhd9wZi0/view?usp=sharing" target="_blank" rel="noreferrer">Bangkit Certificate ↗</a>
-          </div>
           </article>
         </div>
       </section>
 
-      <section class="contact-section" id="kontak">
+      <!-- 10 CONTACT -->
+      <section class="contact-section" id="contact" aria-labelledby="contact-heading">
         <div class="page-width contact-layout">
-          <div class="contact-inner">
-            <p class="eyebrow"><span>08</span><span class="eyebrow-line"></span> Contact</p>
-            <h2>Seeking an<br><span>HR Internship opportunity.</span></h2>
-            <p>
-              Seeking an <strong>HR Internship</strong> opportunity to contribute analytical thinking,
-              people-oriented communication, and process-oriented execution across HR operations
-              and talent management.
+          <div class="contact-inner reveal">
+            <p class="eyebrow"><span>09</span><span class="eyebrow-line" aria-hidden="true"></span> Contact</p>
+            <h2 id="contact-heading">Let&apos;s connect on<br><span>people &amp; data.</span></h2>
+            <p class="contact-description">
+              I am open to <strong>HR Internship</strong> opportunities, people-analytics projects,
+              and collaborative research where psychological insight meets analytical rigor.
             </p>
             <div class="contact-links">
-              <a href="mailto:iskhaqkhakim@gmail.com">iskhaqkhakim@gmail.com <span aria-hidden="true">↗</span></a>
-              <a href="https://wa.me/6289613664142" target="_blank" rel="noreferrer">+6289613664142 <span aria-hidden="true">↗</span></a>
-              <a href="https://www.linkedin.com/in/mukhammadiskhaq" target="_blank" rel="noreferrer">Linkedin <span aria-hidden="true">↗</span></a>
-              <a href="https://github.com/kingkhakim" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="mailto:iskhaqkhakim@gmail.com">
+                iskhaqkhakim@gmail.com <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://wa.me/6289613664142" target="_blank" rel="noopener noreferrer">
+                +62 896-1366-4142 <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://www.linkedin.com/in/mukhammadiskhaq" target="_blank" rel="noopener noreferrer">
+                LinkedIn <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://github.com/kingkhakim" target="_blank" rel="noopener noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
             </div>
           </div>
-          <div class="photo-slot contact-photo" data-photo="contact-portrait">
-            <span class="photo-placeholder"><span class="photo-plus">+</span><span>Additional profile photo</span></span>
-          </div>
+
+          <aside class="contact-summary-card reveal" style="--delay: 100ms" aria-label="Quick profile details">
+            <p class="meta-label">Profile Snapshot</p>
+            <dl class="snapshot-list">
+              <div>
+                <dt>Focus Areas</dt>
+                <dd>Human Resources · Psychometrics · People Analytics</dd>
+              </div>
+              <div>
+                <dt>Education</dt>
+                <dd>B.Psi., Universitas Negeri Surabaya (GPA 3.6/4.00)</dd>
+              </div>
+              <div>
+                <dt>Publication</dt>
+                <dd>ACTIVE Journal (2026) · Latent Class Analysis</dd>
+              </div>
+              <div>
+                <dt>Languages</dt>
+                <dd>Indonesian (Native) · English (TEP 499)</dd>
+              </div>
+            </dl>
+          </aside>
         </div>
       </section>
     </main>
 
     <footer class="site-footer page-width">
-      <a class="wordmark footer-wordmark" href="#beranda">
+      <a class="wordmark footer-wordmark" href="#home">
         <span class="wordmark-mark">MK</span>
         <span class="wordmark-name">Mukhammad Iskhaq Khakim</span>
       </a>
-      <p>Professional portfolio <span aria-hidden="true">·</span> <span id="current-year"></span></p>
+      <p>Psychology · Human Resources · Quantitative Research <span aria-hidden="true">·</span> <span id="current-year"></span></p>
     </footer>
-
   </body>
 </html>
