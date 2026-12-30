@@ -2,13 +2,14 @@ const root = document.documentElement;
 const themeToggle = document.querySelector(".theme-toggle");
 const themeMeta = document.querySelector('meta[name="theme-color"]');
 const menuToggle = document.querySelector(".menu-toggle");
-const navLinks = document.querySelector(".nav-links");
-const navAnchors = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+const mobileNav = document.querySelector("#mobile-nav");
+const navAnchors = Array.from(document.querySelectorAll('.nav-links a[href^="#"], #mobile-nav a[href^="#"]'));
+const slideDots = Array.from(document.querySelectorAll('.slide-dot[href^="#"]'));
 const scrollProgress = document.querySelector(".scroll-progress");
 const yearEl = document.querySelector("#current-year");
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// Enable CSS reveal animations only when JS is active
+// Enable CSS slide reveal animations only when JS is active
 root.classList.add("js-ready");
 
 // Footer year
@@ -16,7 +17,7 @@ if (yearEl) {
   yearEl.textContent = String(new Date().getFullYear());
 }
 
-// Theme persistence & toggle
+// Theme persistence & toggle (default dark #000000 matching art template)
 const savedTheme = localStorage.getItem("mukhammad-portfolio-theme");
 if (savedTheme === "light" || savedTheme === "dark") {
   root.dataset.theme = savedTheme;
@@ -30,7 +31,7 @@ function updateThemeUI() {
     if (icon) icon.textContent = isLight ? "☾" : "☼";
   }
   if (themeMeta) {
-    themeMeta.setAttribute("content", isLight ? "#f6f5f1" : "#0d0d12");
+    themeMeta.setAttribute("content", isLight ? "#f5f7fa" : "#000000");
   }
 }
 
@@ -44,28 +45,28 @@ if (themeToggle) {
 
 updateThemeUI();
 
-// Mobile navigation menu
+// Mobile burger menu
 function closeMobileMenu() {
-  if (!menuToggle || !navLinks) return;
+  if (!menuToggle || !mobileNav) return;
   menuToggle.setAttribute("aria-expanded", "false");
-  navLinks.classList.remove("is-open");
+  mobileNav.classList.remove("is-open");
 }
 
-if (menuToggle && navLinks) {
+if (menuToggle && mobileNav) {
   menuToggle.addEventListener("click", () => {
     const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
     menuToggle.setAttribute("aria-expanded", String(!isOpen));
-    navLinks.classList.toggle("is-open", !isOpen);
+    mobileNav.classList.toggle("is-open", !isOpen);
   });
 
-  navLinks.addEventListener("click", (event) => {
+  mobileNav.addEventListener("click", (event) => {
     if (event.target.closest("a")) {
       closeMobileMenu();
     }
   });
 
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && navLinks.classList.contains("is-open")) {
+    if (event.key === "Escape" && mobileNav.classList.contains("is-open")) {
       closeMobileMenu();
       menuToggle.focus();
     }
@@ -73,7 +74,7 @@ if (menuToggle && navLinks) {
 
   document.addEventListener("click", (event) => {
     if (
-      navLinks.classList.contains("is-open") &&
+      mobileNav.classList.contains("is-open") &&
       !event.target.closest(".navigation")
     ) {
       closeMobileMenu();
@@ -105,7 +106,7 @@ if (scrollProgress && !prefersReducedMotion) {
   updateProgress();
 }
 
-// Scroll reveal via IntersectionObserver
+// Slide-in scroll reveal via IntersectionObserver
 const revealEls = Array.from(document.querySelectorAll(".reveal, .reveal-media"));
 
 if (prefersReducedMotion || !("IntersectionObserver" in window)) {
@@ -121,27 +122,25 @@ if (prefersReducedMotion || !("IntersectionObserver" in window)) {
       });
     },
     {
-      threshold: 0.12,
-      rootMargin: "0px 0px -40px 0px"
+      threshold: 0.1,
+      rootMargin: "0px 0px -36px 0px"
     }
   );
 
   revealEls.forEach((el) => revealObserver.observe(el));
 }
 
-// Active navigation section highlighting
-const sectionMap = navAnchors
-  .map((anchor) => {
-    const id = anchor.getAttribute("href")?.slice(1);
-    const section = id ? document.getElementById(id) : null;
-    return section ? { anchor, section } : null;
-  })
+// Active slide rail & nav section highlighting
+const slideIds = ["home", "summary", "education", "experience", "organization", "research", "projects", "skills", "certifications", "contact"];
+const slideSections = slideIds
+  .map((id) => document.getElementById(id))
   .filter(Boolean);
 
-if (sectionMap.length && "IntersectionObserver" in window) {
-  const setActiveNav = (activeId) => {
-    sectionMap.forEach(({ anchor, section }) => {
-      const isActive = section.id === activeId;
+if (slideSections.length && "IntersectionObserver" in window) {
+  const setActiveSlide = (activeId) => {
+    navAnchors.forEach((anchor) => {
+      const targetId = anchor.getAttribute("href")?.slice(1);
+      const isActive = targetId === activeId;
       anchor.classList.toggle("is-active", isActive);
       if (isActive) {
         anchor.setAttribute("aria-current", "location");
@@ -149,22 +148,36 @@ if (sectionMap.length && "IntersectionObserver" in window) {
         anchor.removeAttribute("aria-current");
       }
     });
+
+    slideDots.forEach((dot) => {
+      const isActive = dot.dataset.slideTarget === activeId;
+      dot.classList.toggle("is-active", isActive);
+      if (isActive) {
+        dot.setAttribute("aria-current", "location");
+      } else {
+        dot.removeAttribute("aria-current");
+      }
+    });
   };
 
-  const navObserver = new IntersectionObserver(
+  const slideObserver = new IntersectionObserver(
     (entries) => {
       const visible = entries
         .filter((entry) => entry.isIntersecting)
         .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
       if (visible.length > 0) {
-        setActiveNav(visible[0].target.id);
+        setActiveSlide(visible[0].target.id);
       }
     },
     {
-      rootMargin: "-25% 0px -55% 0px",
+      rootMargin: "-20% 0px -55% 0px",
       threshold: [0.05, 0.25, 0.5]
     }
   );
 
-  sectionMap.forEach(({ section }) => navObserver.observe(section));
+  slideSections.forEach((section) => slideObserver.observe(section));
 }
+
+slideDots.forEach((dot) => {
+  dot.addEventListener("click", () => dot.blur());
+});

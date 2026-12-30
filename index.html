@@ -3,16 +3,21 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#0d0d12">
+    <meta name="theme-color" content="#000000">
     <meta
       name="description"
       content="Mukhammad Iskhaq Khakim — Psychology graduate with quantitative research experience in psychometrics and Latent Class Analysis, alongside practical exposure to HR operations, recruitment workflows, and people analytics."
     >
     <title>Mukhammad Iskhaq Khakim — Psychology, HR &amp; Quantitative Research</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23000000'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%2364cefb' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23ffffff'/%3E%3C/svg%3E"
+    >
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
     >
     <link rel="preload" href="assets/portrait.jpg" as="image">
@@ -25,23 +30,12 @@
 
     <header class="site-header" id="top">
       <nav class="navigation page-width" aria-label="Main navigation">
-        <a class="wordmark" href="#home" aria-label="Mukhammad Iskhaq Khakim, home">
-          <span class="wordmark-mark">MK</span>
+        <a class="wordmark logo" href="#home" aria-label="Mukhammad Iskhaq Khakim, home">
+          <span class="ring" aria-hidden="true"><i></i></span>
           <span class="wordmark-name">Mukhammad Iskhaq Khakim</span>
         </a>
 
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="nav-links"
-          aria-label="Toggle navigation menu"
-        >
-          <span></span>
-          <span></span>
-        </button>
-
-        <div class="nav-links" id="nav-links">
+        <div class="nav-links pill" id="nav-links">
           <a href="#summary">Summary</a>
           <a href="#education">Education</a>
           <a href="#experience">Experience</a>
@@ -49,7 +43,13 @@
           <a href="#projects">Projects</a>
           <a href="#skills">Skills</a>
           <a href="#certifications">Certifications</a>
-          <a href="#contact">Contact</a>
+          <a href="#contact">
+            Contact
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+        </div>
+
+        <div class="nav-actions">
           <button
             class="theme-toggle"
             type="button"
@@ -58,60 +58,116 @@
           >
             <span class="theme-icon" aria-hidden="true">☼</span>
           </button>
+          <button
+            class="menu-toggle burger"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Toggle navigation menu"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+
+        <div class="mobile" id="mobile-nav">
+          <a href="#summary">Summary</a>
+          <a href="#education">Education</a>
+          <a href="#experience">Experience</a>
+          <a href="#research">Research</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#contact">Contact</a>
         </div>
       </nav>
     </header>
 
+    <aside class="slide-rail" aria-label="Slide navigation">
+      <a class="slide-dot is-active" href="#home" data-slide-target="home" aria-label="Slide 01: Profile"><span class="slide-dot-label">Profile</span></a>
+      <a class="slide-dot" href="#summary" data-slide-target="summary" aria-label="Slide 02: Summary"><span class="slide-dot-label">Summary</span></a>
+      <a class="slide-dot" href="#education" data-slide-target="education" aria-label="Slide 03: Education"><span class="slide-dot-label">Education</span></a>
+      <a class="slide-dot" href="#experience" data-slide-target="experience" aria-label="Slide 04: Experience"><span class="slide-dot-label">Experience</span></a>
+      <a class="slide-dot" href="#organization" data-slide-target="organization" aria-label="Slide 05: Organization"><span class="slide-dot-label">Organization</span></a>
+      <a class="slide-dot" href="#research" data-slide-target="research" aria-label="Slide 06: Research"><span class="slide-dot-label">Research</span></a>
+      <a class="slide-dot" href="#projects" data-slide-target="projects" aria-label="Slide 07: Projects"><span class="slide-dot-label">Projects</span></a>
+      <a class="slide-dot" href="#skills" data-slide-target="skills" aria-label="Slide 08: Skills"><span class="slide-dot-label">Skills</span></a>
+      <a class="slide-dot" href="#certifications" data-slide-target="certifications" aria-label="Slide 09: Certifications"><span class="slide-dot-label">Certifications</span></a>
+      <a class="slide-dot" href="#contact" data-slide-target="contact" aria-label="Slide 10: Contact"><span class="slide-dot-label">Contact</span></a>
+    </aside>
+
     <main id="content">
       <!-- 01 HERO -->
-      <section class="hero page-width" id="home" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow hero-anim" style="--delay: 0ms">
-            <span class="status-dot" aria-hidden="true"></span>
-            Open to HR &amp; People Analytics Opportunities
-          </p>
-          <p class="hero-greeting hero-anim" style="--delay: 70ms">Hello, I&apos;m</p>
-          <h1 id="hero-title" class="hero-anim" style="--delay: 140ms">
-            Mukhammad<br><span>Iskhaq Khakim.</span>
-          </h1>
-          <p class="hero-role hero-anim" style="--delay: 210ms">
-            Psychology Graduate <span aria-hidden="true">·</span> Human Resources <span aria-hidden="true">·</span> Quantitative Research &amp; People Analytics
-          </p>
-          <p class="hero-description hero-anim" style="--delay: 280ms">
-            I combine psychological measurement, statistical modeling, and structured HR workflows
-            to understand human behavior and support evidence-based people decisions.
-          </p>
-          <div class="hero-actions hero-anim" style="--delay: 350ms">
-            <a class="button button-primary" href="#research">
-              Explore Research <span aria-hidden="true">↘</span>
-            </a>
-            <a class="button button-secondary" href="#experience">
-              Experience
-            </a>
-            <a class="text-link" href="#contact">
-              Contact <span aria-hidden="true">→</span>
-            </a>
-          </div>
-        </div>
+      <section class="hero slide-section" id="home" aria-labelledby="hero-title">
+        <video
+          class="hero-video"
+          autoplay
+          loop
+          muted
+          playsinline
+          aria-hidden="true"
+          src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260328_105406_16f4600d-7a92-4292-b96e-b19156c7830a.mp4"
+        ></video>
+        <div class="hero-scrim" aria-hidden="true"></div>
 
-        <div class="hero-portrait hero-anim-media" style="--delay: 220ms" aria-label="Portrait of Mukhammad Iskhaq Khakim">
-          <div class="portrait-frame">
-            <img src="assets/portrait.jpg" alt="Portrait of Mukhammad Iskhaq Khakim">
+        <div class="hero-wrap page-width">
+          <div class="hero-top">
+            <p class="hero-description hero-top-left hero-anim" style="--delay: 80ms">
+              I combine psychological measurement, statistical modeling, and structured HR workflows
+              to understand human behavior and support evidence-based people decisions.
+            </p>
+            <div class="hero-top-right hero-anim" style="--delay: 140ms">
+              <p class="eyebrow hero-status">
+                <span class="status-dot" aria-hidden="true"></span>
+                Open to HR &amp; People Analytics Opportunities
+              </p>
+              <p class="hero-role">
+                Psychology Graduate <span aria-hidden="true">·</span> Human Resources <span aria-hidden="true">·</span> Quantitative Research &amp; People Analytics
+              </p>
+            </div>
           </div>
-          <div class="portrait-caption">
-            <span>Psychology</span>
-            <span class="caption-divider" aria-hidden="true"></span>
-            <span>HR</span>
-            <span class="caption-divider" aria-hidden="true"></span>
-            <span>Quant Research</span>
-          </div>
-          <span class="portrait-index" aria-hidden="true">01 / PROFILE</span>
-        </div>
 
-        <a class="scroll-cue hero-anim" style="--delay: 480ms" href="#summary">
-          <span class="scroll-cue-line" aria-hidden="true"></span>
-          Scroll to explore
-        </a>
+          <div class="hero-center">
+            <p class="hero-greeting hero-anim" style="--delay: 180ms">Hello, I&apos;m</p>
+            <h1 id="hero-title" class="hero-anim" style="--delay: 240ms">
+              <span>Mukhammad</span><span><span class="shiny">Iskhaq Khakim.</span></span>
+            </h1>
+
+            <div class="hero-stage">
+              <div class="hero-actions hero-anim" style="--delay: 320ms">
+                <a class="cta cta-primary" href="#research">
+                  Explore Research
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a class="cta cta-secondary" href="#experience">
+                  Experience
+                </a>
+                <a class="cta cta-ghost" href="#contact">
+                  Contact
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+
+              <div class="hero-portrait hero-anim-media" style="--delay: 280ms" aria-label="Portrait of Mukhammad Iskhaq Khakim">
+                <div class="portrait-frame">
+                  <img src="assets/portrait.jpg" alt="Portrait of Mukhammad Iskhaq Khakim">
+                </div>
+                <div class="portrait-caption">
+                  <span>Psychology</span>
+                  <span class="caption-divider" aria-hidden="true"></span>
+                  <span>HR</span>
+                  <span class="caption-divider" aria-hidden="true"></span>
+                  <span>Quant Research</span>
+                </div>
+                <span class="portrait-index" aria-hidden="true">01 / PROFILE</span>
+              </div>
+            </div>
+          </div>
+
+          <a class="scroll-cue hero-anim" style="--delay: 460ms" href="#summary">
+            <span class="scroll-cue-line" aria-hidden="true"></span>
+            Scroll to explore
+          </a>
+        </div>
       </section>
 
       <!-- 02 PROFESSIONAL SUMMARY -->
@@ -1004,8 +1060,8 @@
     </main>
 
     <footer class="site-footer page-width">
-      <a class="wordmark footer-wordmark" href="#home">
-        <span class="wordmark-mark">MK</span>
+      <a class="wordmark footer-wordmark logo" href="#home">
+        <span class="ring" aria-hidden="true"><i></i></span>
         <span class="wordmark-name">Mukhammad Iskhaq Khakim</span>
       </a>
       <p>Psychology · Human Resources · Quantitative Research <span aria-hidden="true">·</span> <span id="current-year"></span></p>
